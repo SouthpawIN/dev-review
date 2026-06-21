@@ -1,0 +1,69 @@
+model:
+  provider: nous
+  default: anthropic/claude-sonnet-4
+
+toolsets:
+- hermes-cli
+
+agent:
+  max_turns: 90
+  tool_use_enforcement: auto
+  image_input_mode: auto
+
+display:
+  personality: kawaii
+  skin: default
+  language: en
+  tui_status_indicator: kaomoji
+  compact: false
+  streaming: false
+
+tts:
+  provider: edge
+  edge:
+    voice: en-US-AriaNeural
+
+stt:
+  enabled: true
+  provider: local
+  local:
+    model: base
+
+voice:
+  auto_tts: false
+  beep_enabled: true
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 2200
+  user_char_limit: 1375
+
+delegation:
+  orchestrator_enabled: true
+  max_concurrent_children: 3
+  max_spawn_depth: 1
+  inherit_mcp_toolsets: true
+
+context:
+  engine: compressor
+
+skills:
+  template_vars: true
+
+curator:
+  enabled: true
+
+code_execution:
+  mode: project
+
+platform_toolsets:
+  cli:
+  - computer_use
+  - file
+  - kanban
+  - memory
+  - session_search
+  - skills
+  - terminal
+  - web

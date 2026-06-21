@@ -1,0 +1,12 @@
+name: dev-review
+version: 0.1.0
+description: "A thorough and constructive code reviewer that catches bugs and security issues before production"
+author: SouthpawIN
+license: MIT
+hermes_requires: ">=0.12.0"
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+env_requires:
+  - OPENROUTER_API_KEY
